@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+</head>
+<body>
+    <h1 id="title">User Survey</h1>
+    <p id="description">Please take a moment to fill out this survey to help us improve.</p>
+
+    <form id="survey-form">
+        <label for="name" id="name-label">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+
+        <label for="email" id="email-label">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+        <label for="number" id="number-label">Age:</label>
+        <input type="number" id="number" name="number" min="18" max="99" placeholder="Enter your age (18-99)"><br><br>
+
+        <label for="dropdown">Preferred Role:</label>
+        <select id="dropdown" name="role">
+            <option value="">Select an option</option>
+            <option value="student">Student</option>
+            <option value="professional">Professional</option>
+            <option value="other">Other</option>
+        </select><br><br>
+
+        <fieldset>
+            <legend>How did you hear about us?</legend>
+            <input type="radio" id="social-media" name="source" value="social-media">
+            <label for="social-media">Social Media</label><br>
+            <input type="radio" id="friend" name="source" value="friend">
+            <label for="friend">Friend</label><br>
+            <input type="radio" id="search-engine" name="source" value="search-engine">
+            <label for="search-engine">Search Engine</label>
+        </fieldset><br>
+
+        <fieldset>
+            <legend>What features are most important to you?</legend>
+            <input type="checkbox" id="feature1" name="features" value="feature1">
+            <label for="feature1">Feature 1</label><br>
+            <input type="checkbox" id="feature2" name="features" value="feature2">
+            <label for="feature2">Feature 2</label><br>
+            <input type="checkbox" id="feature3" name="features" value="feature3">
+            <label for="feature3">Feature 3</label>
+        </fieldset><br>
+
+        <label for="comments">Additional Comments:</label><br>
+        <textarea id="comments" name="comments" rows="5" cols="40"></textarea><br><br>
+
+        <button type="submit" id="submit">Submit</button>
+    </form>
+</body>
+</html>
